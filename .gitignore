@@ -1,0 +1,26 @@
+# Android derleme çıktıları
+build/
+app/build/
+.gradle/
+local.properties
+*.apk
+*.aab
+
+# Android Studio / IntelliJ ayarları
+.idea/
+*.iml
+out/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Yayın anahtarları (GitHub'a gitmemeli)
+*.jks
+*.keystore
+
+# Sunucunun yerel veritabanı
+data/
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
